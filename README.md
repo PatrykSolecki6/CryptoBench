@@ -3,6 +3,15 @@
 Running times of classical and post-quantum algorithms from `pyca/cryptography`
 (key establishment, digital signatures, authenticated encryption).
 
+Repository: https://github.com/PatrykSolecki6/CryptoBench
+
+- `results/run-1`: usual machine (ASUS laptop, Windows 11, AMD Ryzen, on mains power)
+- `results/run-2`: second environment, the same laptop on battery (charger unplugged,
+  "High performance" power plan; battery state logged in `power_status_*.txt`)
+
+One-click launchers: `run_benchmark.bat` (sets up `.venv`, runs into `results/run-1`)
+and `run_benchmark_battery.bat` (refuses to start on mains power, runs into `results/run-2`).
+
 ## Setup (Windows, PowerShell)
 
 ```powershell
